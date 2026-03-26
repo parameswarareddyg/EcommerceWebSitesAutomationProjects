@@ -1,0 +1,12 @@
+#please provide all key names in lower case only in this file
+
+url = https://www.flipkart.com/
+
+#remote_saucelabs,local
+runmode = local
+
+passtestscreenshot = yes
+failtestscreenshot = yes
+skiptestscreenshot = yes
+retryfailed = no
+categorytype = smoke

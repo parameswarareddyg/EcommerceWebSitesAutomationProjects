@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" data-provider-thread-count="1">
+ <listeners>
+    <listener class-name="com.gunnampalli.listeners.ListenersClass"/>
+    <listener class-name="com.gunnampalli.listeners.MethodInterceptor"/>
+    <listener class-name="com.gunnampalli.listeners.AnnotationTransformer"/>
+ </listeners>
+ <test thread-count="1" name="Test" parallel="false">
+   <classes>
+     <class name="com.gunnampalli.test.AmazonTest"/>
+   </classes>
+ </test> 
+</suite>
